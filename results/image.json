@@ -1,0 +1,25 @@
+{
+  "accuracy": 0.9225589225589226,
+  "confusion": [
+    [
+      95,
+      3,
+      2
+    ],
+    [
+      9,
+      87,
+      4
+    ],
+    [
+      5,
+      0,
+      92
+    ]
+  ],
+  "classes": [
+    "Asian hornet",
+    "European hornet",
+    "wasp"
+  ]
+}
