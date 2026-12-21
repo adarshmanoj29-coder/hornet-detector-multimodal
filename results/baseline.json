@@ -1,0 +1,64 @@
+{
+  "random": {
+    "hornet": [
+      85,
+      88
+    ],
+    "bee": [
+      1,
+      112
+    ],
+    "background": [
+      0,
+      101
+    ]
+  },
+  "month": {
+    "hornet": [
+      26,
+      88
+    ],
+    "bee": [
+      71,
+      112
+    ],
+    "background": [
+      22,
+      101
+    ]
+  },
+  "month_oct": {
+    "hornet": [
+      1,
+      50
+    ],
+    "background": [
+      0,
+      15
+    ]
+  },
+  "month_dec": {
+    "hornet": [
+      25,
+      38
+    ],
+    "bee": [
+      19,
+      58
+    ],
+    "background": [
+      2,
+      66
+    ]
+  },
+  "month_may": {
+    "bee": [
+      52,
+      54
+    ],
+    "background": [
+      20,
+      20
+    ]
+  }
+}

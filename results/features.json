@@ -1,0 +1,128 @@
+{
+  "raw": {
+    "all_hornet": [
+      38,
+      88
+    ],
+    "all_bee": [
+      53,
+      112
+    ],
+    "all_background": [
+      24,
+      101
+    ],
+    "oct_hornet": [
+      4,
+      50
+    ],
+    "oct_background": [
+      0,
+      15
+    ],
+    "dec_hornet": [
+      34,
+      38
+    ],
+    "dec_bee": [
+      4,
+      58
+    ],
+    "dec_background": [
+      4,
+      66
+    ],
+    "may_bee": [
+      49,
+      54
+    ],
+    "may_background": [
+      20,
+      20
+    ]
+  },
+  "peaks": {
+    "all_hornet": [
+      42,
+      88
+    ],
+    "all_bee": [
+      4,
+      112
+    ],
+    "all_background": [
+      0,
+      101
+    ],
+    "oct_hornet": [
+      6,
+      50
+    ],
+    "oct_background": [
+      0,
+      15
+    ],
+    "dec_hornet": [
+      36,
+      38
+    ],
+    "dec_bee": [
+      4,
+      58
+    ],
+    "dec_background": [
+      0,
+      66
+    ],
+    "may_bee": [
+      0,
+      54
+    ],
+    "may_background": [
+      0,
+      20
+    ]
+  },
+  "wingbeat": {
+    "all_hornet": [
+      82,
+      88
+    ],
+    "all_bee": [
+      16,
+      112
+    ],
+    "all_background": [
+      1,
+      101
+    ],
+    "oct_hornet": [
+      46,
+      50
+    ],
+    "oct_background": [
+      0,
+      15
+    ],
+    "dec_hornet": [
+      36,
+      38
+    ],
+    "dec_bee": [
+      16,
+      58
+    ],
+    "dec_background": [
+      0,
+      66
+    ],
+    "may_bee": [
+      0,
+      54
+    ],
+    "may_background": [
+      1,
+      20
+    ]
+  }
+}
